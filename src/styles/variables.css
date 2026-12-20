@@ -1,0 +1,63 @@
+:root {
+  /* Soft Luxury Jewellery Palette */
+  --ivory: #f8f5ef;
+  --ivory-soft: #fcfaf6;
+  --ivory-pure: #ffffff;
+  --beige: #e8ddd0;
+  --beige-light: #f1e9de;
+  --champagne: #d8c3a5;
+  --gold: #b69a75;
+  --gold-deep: #9c7f5a;
+  --gold-soft: rgba(182, 154, 117, 0.16);
+  --warm-brown: #766557;
+  --dark-cocoa: #453b34;
+  --cocoa-deep: #2f2722;
+
+  /* Semantic Status (muted to stay within soft luxury aesthetic) */
+  --success-bg: #eef2ea;
+  --success-text: #455c3c;
+  --success-border: #ccd7c5;
+  --warning-bg: #f6efe2;
+  --warning-text: #7c5f2c;
+  --warning-border: #e2d1b0;
+  --danger-bg: #f7ece9;
+  --danger-text: #8a4438;
+  --danger-border: #e3c8c2;
+  --info-bg: #edf1f4;
+  --info-text: #425969;
+  --info-border: #cad4dc;
+
+  /* Borders & Surfaces */
+  --border: rgba(118, 101, 87, 0.16);
+  --border-strong: rgba(118, 101, 87, 0.28);
+  --surface-card: #fcfaf6;
+  --surface-elevated: #ffffff;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Shadows */
+  --shadow-xs: 0 2px 8px rgba(69, 59, 52, 0.04);
+  --shadow-sm: 0 6px 20px rgba(69, 59, 52, 0.06);
+  --shadow-md: 0 12px 32px rgba(69, 59, 52, 0.08);
+  --shadow-lg: 0 24px 60px rgba(69, 59, 52, 0.12);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease);
+  --transition-base: 280ms var(--ease);
+  --transition-slow: 420ms var(--ease);
+
+  /* Layout */
+  --container-max: 1320px;
+  --header-height: 78px;
+  --announcement-height: 36px;
+}
